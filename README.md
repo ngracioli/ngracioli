@@ -14,7 +14,7 @@ Passionate about learning new technologies and solving problems through clean, e
 #### **Quick facts about me:**
 
 - 👋 Most people call me Nick.
-- 💻 Currently working as a Software Engineer at [Yeb](https://yeb.com.br).
+- 💻 Currently working as a Data Scientist at [PagBank](https://pagbank.com.br).
 - 🔌 I enjoy building APIs, integrations and automations.
 - 🤖 Exploring how AI agents can improve software development workflows.
 - ☕ Most bugs are solved after coffee and `console.log()`.
